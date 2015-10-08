@@ -8,6 +8,6 @@
 
 ## 服务端
 
-服务端选用netty-socketio
+服务端选用[netty-socketio](https://github.com/mrniko/netty-socketio)
 
 h5中使用Websocket做交互，前端框架工具选择socketio，
