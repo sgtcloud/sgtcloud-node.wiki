@@ -17,4 +17,4 @@
 不足的地方 是netty+socket.io没有官方支持，而且网上现有资料太少
 
 ## 客户端
-h5中使用Websocket做交互，前端框架工具选择socketio，
+h5中使用Websocket做交互，前端框架工具选择[socketio](http://www.socket.io)，
