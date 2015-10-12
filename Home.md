@@ -1,5 +1,5 @@
 
 sgt-node
 
-* [大厅业务设计](wiki/需求)
+* [大厅业务设计](wiki/房间大厅)
 * [sgt-node-socket](wiki/sgt-node-socket)
